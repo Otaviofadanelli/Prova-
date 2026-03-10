@@ -1,0 +1,4 @@
+C:\Users\452335624\Documents\Prova\obj\Debug\net8.0\Prova.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\452335624\Documents\Prova\obj\Debug\net8.0\Prova.AssemblyInfoInputs.cache
+C:\Users\452335624\Documents\Prova\obj\Debug\net8.0\Prova.AssemblyInfo.cs
+C:\Users\452335624\Documents\Prova\obj\Debug\net8.0\Prova.csproj.CoreCompileInputs.cache
